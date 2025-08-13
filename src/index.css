@@ -1,0 +1,148 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Microsoft Customer Service Design System - Professional Blue-to-Teal Theme */
+
+@layer base {
+  :root {
+    --background: 0 0% 99%;
+    --foreground: 218 11% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 218 11% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 218 11% 15%;
+
+    /* Microsoft Blue Color Palette */
+    --primary: 215 82% 51%;
+    --primary-foreground: 0 0% 100%;
+    --primary-hover: 215 82% 46%;
+
+    /* Teal Accent Colors */
+    --secondary: 174 72% 56%;
+    --secondary-foreground: 0 0% 100%;
+    --secondary-hover: 174 72% 51%;
+
+    --muted: 215 16% 97%;
+    --muted-foreground: 215 13% 45%;
+
+    --accent: 174 72% 56%;
+    --accent-foreground: 0 0% 100%;
+
+    --success: 142 76% 36%;
+    --success-foreground: 0 0% 100%;
+
+    --warning: 48 96% 53%;
+    --warning-foreground: 218 11% 15%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 215 20% 91%;
+    --input: 215 20% 91%;
+    --ring: 215 82% 51%;
+
+    --radius: 0.75rem;
+
+    /* Custom Microsoft Theme Colors */
+    --ms-blue: 215 82% 51%;
+    --ms-teal: 174 72% 56%;
+    --ms-blue-light: 215 100% 95%;
+    --ms-teal-light: 174 100% 95%;
+
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(var(--ms-blue)), hsl(var(--ms-teal)));
+    --gradient-primary-soft: linear-gradient(135deg, hsl(var(--ms-blue) / 0.1), hsl(var(--ms-teal) / 0.1));
+    --gradient-hero: linear-gradient(135deg, hsl(var(--ms-blue)), hsl(var(--ms-teal)));
+
+    /* Shadows */
+    --shadow-soft: 0 4px 16px hsl(var(--ms-blue) / 0.1);
+    --shadow-card: 0 8px 32px hsl(var(--ms-blue) / 0.12);
+    --shadow-hover: 0 12px 40px hsl(var(--ms-blue) / 0.2);
+
+    /* Animation */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 218 27% 6%;
+    --foreground: 0 0% 98%;
+
+    --card: 218 23% 8%;
+    --card-foreground: 0 0% 98%;
+
+    --popover: 218 23% 8%;
+    --popover-foreground: 0 0% 98%;
+
+    --primary: 215 82% 51%;
+    --primary-foreground: 0 0% 100%;
+    --primary-hover: 215 82% 56%;
+
+    --secondary: 174 72% 56%;
+    --secondary-foreground: 0 0% 100%;
+    --secondary-hover: 174 72% 61%;
+
+    --muted: 218 23% 12%;
+    --muted-foreground: 218 11% 65%;
+
+    --accent: 174 72% 56%;
+    --accent-foreground: 0 0% 100%;
+
+    --success: 142 76% 36%;
+    --success-foreground: 0 0% 100%;
+
+    --warning: 48 96% 53%;
+    --warning-foreground: 218 11% 15%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 218 23% 15%;
+    --input: 218 23% 15%;
+    --ring: 215 82% 51%;
+
+    --gradient-primary: linear-gradient(135deg, hsl(var(--ms-blue)), hsl(var(--ms-teal)));
+    --gradient-primary-soft: linear-gradient(135deg, hsl(var(--ms-blue) / 0.2), hsl(var(--ms-teal) / 0.2));
+    --gradient-hero: linear-gradient(135deg, hsl(var(--ms-blue)), hsl(var(--ms-teal)));
+
+    --shadow-soft: 0 4px 16px hsl(0 0% 0% / 0.3);
+    --shadow-card: 0 8px 32px hsl(0 0% 0% / 0.4);
+    --shadow-hover: 0 12px 40px hsl(0 0% 0% / 0.5);
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
